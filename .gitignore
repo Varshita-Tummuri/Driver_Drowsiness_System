@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+eggs/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtualenv
+venv/
+ENV/
+.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model and large data files (use Git LFS or external storage)
+/model/*.h5
+/model/*.pt
+/model/*.onnx
+/train/data/
+
+# Audio / media
+/public/*.mp3
+/public/*.wav
+
+# Logs
+*.log

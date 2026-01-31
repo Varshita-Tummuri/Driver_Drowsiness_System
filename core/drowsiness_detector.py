@@ -90,7 +90,7 @@ class DrowsinessDetector:
                 else:
                     boxes_eyes.append(box)
 
-                # Tìm bounding box label head có diện tích lớn nhất
+               
                 largest_area = 0
                 largest_box_head = None
                 for box in boxes_heads:
@@ -99,7 +99,7 @@ class DrowsinessDetector:
                         largest_area = area
                         largest_box_head = box
 
-                # Xét các bounding box label 1 nằm trong bounding box label 0 có diện tích lớn nhất
+               
             self.both_eye_close = False
             status = []
             for box in boxes_eyes:
